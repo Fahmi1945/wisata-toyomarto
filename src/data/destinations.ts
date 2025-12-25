@@ -3,103 +3,46 @@ import { Destination } from '@/types';
 export const destinations: Destination[] = [
   {
     id: '1',
-    name: 'Candi Badut',
-    slug: 'candi-badut',
+    name: 'Candi Sumberawan',
+    slug: 'candi-sumberawan',
     category: 'Sejarah',
-    shortDescription:
-      'Candi tertua di Jawa Timur, peninggalan Kerajaan Kanjuruhan abad ke-8.',
-    fullDescription:
-      'Candi Badut merupakan candi Hindu tertua di Jawa Timur yang dibangun pada masa Kerajaan Kanjuruhan sekitar abad ke-8 Masehi. Candi ini memiliki arsitektur yang unik dengan gaya perpaduan Hindu-Buddha. Lokasi candi yang berada di tengah sawah memberikan suasana yang tenang dan cocok untuk wisata sejarah serta fotografi.',
-    image: '/images/wisata/candi-badut.jpg',
+    shortDescription: 'Satu-satunya stupa Buddha di Jawa Timur dengan suasana hutan pinus yang asri.',
+    fullDescription: 'Candi Sumberawan merupakan situs purbakala peninggalan Kerajaan Singhasari. Berbeda dengan candi lain, bangunan ini berbentuk stupa murni tanpa tangga maupun relief, melambangkan kesederhanaan dan kesucian.',
+    image: 'https://images.unsplash.com/photo-1596402184320-417e7178b2cd?q=80&w=2070&auto=format&fit=crop',
     gallery: [
-      '/images/wisata/candi-badut-1.jpg',
-      '/images/wisata/candi-badut-2.jpg',
-      '/images/wisata/candi-badut-3.jpg',
+       'https://images.unsplash.com/photo-1596402184320-417e7178b2cd?q=80&w=2070&auto=format&fit=crop',
+       'https://images.unsplash.com/photo-1627918536868-b326d9f0f95e?q=80&w=2070&auto=format&fit=crop'
     ],
     location: {
-      address: 'Dusun Badut, Desa Toyomarto',
-      coordinates: {
-        lat: -7.9234567,
-        lng: 112.6789012,
-      },
+      address: 'Desa Toyomarto, Kec. Singosari, Kab. Malang',
+      coordinates: { 
+        lat: -7.8689, 
+        lng: 112.6467 
+      }
     },
-    openingHours: '08:00 - 17:00 WIB',
-    ticketPrice: 'Gratis',
-    facilities: ['Parkir', 'Toilet', 'Warung'],
-    featured: true,
+    openingHours: '07.00 - 17.00 WIB',
+    ticketPrice: 'Rp 5.000',
+    facilities: ['Area Parkir', 'Toilet', 'Warung Makan', 'Spot Foto', 'Musholla'],
+    featured: true
   },
   {
     id: '2',
-    name: 'Sumber Jenon',
-    slug: 'sumber-jenon',
+    name: 'Sumber Air Tirta',
+    slug: 'sumber-air-tirta',
     category: 'Alam',
-    shortDescription:
-      'Sumber mata air alami dengan air yang jernih dan sejuk di tengah hutan.',
-    fullDescription:
-      'Sumber Jenon adalah mata air alami yang terletak di kawasan hutan Desa Toyomarto. Air yang mengalir sangat jernih dan dingin, berasal dari resapan air Gunung Arjuno. Tempat ini menjadi favorit warga untuk berendam, memancing, atau sekadar menikmati udara segar pegunungan.',
-    image: '/images/wisata/sumber-jenon.jpg',
-    gallery: [
-      '/images/wisata/sumber-jenon-1.jpg',
-      '/images/wisata/sumber-jenon-2.jpg',
-    ],
+    shortDescription: 'Mata air alami yang jernih dan menyegarkan langsung dari pegunungan.',
+    fullDescription: 'Sumber mata air yang dipercaya memiliki khasiat dan kesegaran alami. Lokasinya yang berada di rerimbunan pohon besar membuat area ini sangat sejuk dan cocok untuk relaksasi.',
+    image: 'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?q=80&w=2070&auto=format&fit=crop',
     location: {
-      address: 'Dusun Jenon, Desa Toyomarto',
-      coordinates: {
-        lat: -7.9123456,
-        lng: 112.6890123,
-      },
-    },
-    openingHours: '07:00 - 17:00 WIB',
-    ticketPrice: 'Rp 5.000',
-    facilities: ['Parkir', 'Toilet', 'Kamar Bilas', 'Warung'],
-    featured: true,
-  },
-  {
-    id: '3',
-    name: 'Bukit Pandang Arjuno',
-    slug: 'bukit-pandang-arjuno',
-    category: 'Alam',
-    shortDescription:
-      'Spot terbaik untuk menikmati pemandangan Gunung Arjuno dan matahari terbit.',
-    fullDescription:
-      'Bukit Pandang Arjuno merupakan destinasi favorit bagi para pecinta alam dan fotografi. Dari puncak bukit ini, pengunjung dapat menikmati pemandangan spektakuler Gunung Arjuno, hamparan sawah terasering, dan keindahan matahari terbit. Cocok untuk camping atau sekadar piknik bersama keluarga.',
-    image: '/images/wisata/bukit-pandang.jpg',
-    gallery: [
-      '/images/wisata/bukit-pandang-1.jpg',
-      '/images/wisata/bukit-pandang-2.jpg',
-    ],
-    location: {
-      address: 'Dusun Pandang, Desa Toyomarto',
-      coordinates: {
-        lat: -7.9012345,
-        lng: 112.6901234,
-      },
+      address: 'Kawasan Sumberawan, Toyomarto',
+      coordinates: { 
+        lat: -7.8695, 
+        lng: 112.6470 
+      }
     },
     openingHours: '24 Jam',
-    ticketPrice: 'Rp 10.000',
-    facilities: ['Parkir', 'Toilet', 'Area Camping', 'Warung'],
-    featured: true,
-  },
-  {
-    id: '4',
-    name: 'Air Terjun Coban Toyomarto',
-    slug: 'coban-toyomarto',
-    category: 'Alam',
-    shortDescription: 'Air terjun tersembunyi dengan ketinggian 25 meter.',
-    fullDescription:
-      'Air Terjun Coban Toyomarto adalah permata tersembunyi di Desa Toyomarto. Dengan ketinggian sekitar 25 meter, air terjun ini menawarkan pemandangan yang memukau dan udara yang sangat segar. Perjalanan menuju lokasi melewati hutan pinus yang rindang, menambah pengalaman petualangan bagi pengunjung.',
-    image: '/images/wisata/coban-toyomarto.jpg',
-    gallery: ['/images/wisata/coban-toyomarto-1.jpg'],
-    location: {
-      address: 'Dusun Coban, Desa Toyomarto',
-      coordinates: {
-        lat: -7.8901234,
-        lng: 112.7012345,
-      },
-    },
-    openingHours: '07:00 - 16:00 WIB',
-    ticketPrice: 'Rp 15.000',
-    facilities: ['Parkir', 'Toilet', 'Pemandu Lokal'],
-    featured: false,
-  },
+    ticketPrice: 'Gratis',
+    facilities: ['Toilet', 'Gazebo', 'Warung'],
+    featured: true
+  }
 ];

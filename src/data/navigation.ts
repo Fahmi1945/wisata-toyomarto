@@ -18,6 +18,10 @@ export const navigationLinks: NavLink[] = [
     href: '#umkm',
   },
   {
+    label: 'Peta',
+    href: '#peta',
+  },
+  {
     label: 'Tentang',
     href: '#tentang',
   },

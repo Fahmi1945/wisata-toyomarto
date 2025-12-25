@@ -34,7 +34,6 @@ export interface ItineraryItem {
   time: string;
   title: string;
   description: string;
-  duration?: string;
   location?: string;
 }
 
